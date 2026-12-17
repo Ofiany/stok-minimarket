@@ -10,6 +10,7 @@ Proyek mata kuliah Rekayasa Perangkat Lunak, Kelompok 1, Universitas Indraprasta
 
 ## Dokumen Proyek
 Semua dokumen proyek ada di folder [`docs-final-project`](docs-final-project).
+
 **1.** SRS: [1-SRS.pdf](docs-final-project/1-SRS.pdf)
 - **2.** Use Case Diagram: [2-Usecase-Diagram.pdf](docs-final-project/2-Usecase-Diagram.pdf)
 - **3.** Class & Object Diagram: [3-Class-Object-Diagram.pdf](docs-final-project/3-Class-Object-Diagram.pdf)
